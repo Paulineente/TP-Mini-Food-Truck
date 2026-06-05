@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "Pizza",
+    "description": "Pizza maison avec sauce tomate, fromage et basilic.",
+    "price": 10,
+    "image": "./images/pizza.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Tacos",
+    "description": "Tacos simple avec viande, frites et sauce au choix.",
+    "price": 8,
+    "image": "./images/tacos.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Salade",
+    "description": "Salade fraîche avec crudités et vinaigrette légère.",
+    "price": 7.5,
+    "image": "./images/salade.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Sushis",
+    "description": "Assortiment de sushis servi avec sauce soja.",
+    "price": 20,
+    "image": "./images/sushi.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Poulet vindaloo",
+    "description": "Poulet épicé accompagné de riz parfumé.",
+    "price": 13,
+    "image": "./images/poulet.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Burger",
+    "description": "Burger avec steak, cheddar, salade et tomate.",
+    "price": 7.5,
+    "image": "./images/burger.jpg"
+  }
+]
